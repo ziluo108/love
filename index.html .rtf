@@ -1,0 +1,641 @@
+{\rtf1\ansi\ansicpg950\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red109\green109\blue109;\red255\green255\blue254;\red251\green0\blue7;
+\red0\green0\blue0;\red42\green42\blue42;\red107\green0\blue1;\red0\green0\blue255;\red15\green112\blue1;
+\red144\green1\blue18;\red9\green60\blue148;\red19\green118\blue70;\red14\green110\blue109;}
+{\*\expandedcolortbl;;\cssrgb\c50196\c50196\c50196;\cssrgb\c100000\c100000\c99608;\cssrgb\c100000\c0\c0;
+\cssrgb\c0\c0\c0;\cssrgb\c21961\c21961\c21961;\cssrgb\c50196\c0\c0;\cssrgb\c0\c0\c100000;\cssrgb\c0\c50196\c0;
+\cssrgb\c63922\c8235\c8235;\cssrgb\c1569\c31765\c64706;\cssrgb\c3529\c52549\c34510;\cssrgb\c0\c50196\c50196;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww35640\viewh19220\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 html\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "zh-Hant"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "scroll-smooth"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf8 \strokec8 "UTF-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "viewport"\cf0 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf8 \strokec8 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \strokec5 Shaoqi & Ziluo | 2027.02.08 Wedding Invitation\cf6 \strokec6 </\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf9 \strokec9 <!-- \uc0\u24341 \u20837  Google Fonts: Cormorant Garamond \u33287  Noto Serif TC -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 link\cf0 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf8 \strokec8 "preconnect"\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "https://fonts.googleapis.com"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 link\cf0 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf8 \strokec8 "preconnect"\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "https://fonts.gstatic.com"\cf0 \strokec5  \cf4 \strokec4 crossorigin\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 link\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+TC:wght@300;400;500;600;700&display=swap"\cf0 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf8 \strokec8 "stylesheet"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf9 \strokec9 <!-- \uc0\u24341 \u20837  Tailwind CSS -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         tailwind.config = \{\cb1 \
+\cb3             theme: \{\cb1 \
+\cb3                 extend: \{\cb1 \
+\cb3                     colors: \{\cb1 \
+\cb3                         morandi: \{\cb1 \
+\cb3                             gold: \cf10 \strokec10 '#d4a373'\cf0 \strokec5 ,\cb1 \
+\cb3                             goldDark: \cf10 \strokec10 '#b88655'\cf0 \strokec5 ,\cb1 \
+\cb3                             sage: \cf10 \strokec10 '#8da399'\cf0 \strokec5 ,\cb1 \
+\cb3                             sageDark: \cf10 \strokec10 '#6f857b'\cf0 \strokec5 ,\cb1 \
+\cb3                             cream: \cf10 \strokec10 '#faf8f5'\cf0 \strokec5 ,\cb1 \
+\cb3                             sand: \cf10 \strokec10 '#f2ece4'\cf0 \strokec5 ,\cb1 \
+\cb3                             charcoal: \cf10 \strokec10 '#3a3835'\cf0 \strokec5 ,\cb1 \
+\cb3                             muted: \cf10 \strokec10 '#7a756e'\cf0 \cb1 \strokec5 \
+\cb3                         \}\cb1 \
+\cb3                     \},\cb1 \
+\cb3                     fontFamily: \{\cb1 \
+\cb3                         serifEn: [\cf10 \strokec10 '"Cormorant Garamond"'\cf0 \strokec5 , \cf10 \strokec10 'serif'\cf0 \strokec5 ],\cb1 \
+\cb3                         serifTc: [\cf10 \strokec10 '"Noto Serif TC"'\cf0 \strokec5 , \cf10 \strokec10 'serif'\cf0 \strokec5 ],\cb1 \
+\cb3                     \}\cb1 \
+\cb3                 \}\cb1 \
+\cb3             \}\cb1 \
+\cb3         \}\cb1 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 /* \uc0\u20840 \u22495 \u23383 \u39636 \u33287 \u32972 \u26223 \u35373 \u23450  */\cf0 \cb1 \strokec5 \
+\cb3         \cf7 \strokec7 body\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 font-family:\cf0 \strokec5  \cf10 \strokec10 'Noto Serif TC'\cf0 \strokec5 , \cf10 \strokec10 'Cormorant Garamond'\cf0 \strokec5 , \cf11 \strokec11 serif\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 background-color:\cf0 \strokec5  \cf11 \strokec11 #faf8f5\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 color:\cf0 \strokec5  \cf11 \strokec11 #3a3835\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 overflow-x:\cf0 \strokec5  \cf11 \strokec11 hidden\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 /* \uc0\u38364 \u37749 \u22320 \u40670 \u33287 \u22320 \u22336 \u38450 \u26039 \u34892 \u34389 \u29702  */\cf0 \cb1 \strokec5 \
+\cb3         \cf7 \strokec7 .no-wrap\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 white-space:\cf0 \strokec5  \cf11 \strokec11 nowrap\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 display:\cf0 \strokec5  \cf11 \strokec11 inline-block\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 /* \uc0\u34269 \u34899 \u24863 \u20498 \u25976 \u35336 \u26178 \u22120 \u30333 \u33394 \u24494 \u20809 \u21345 \u29255  */\cf0 \cb1 \strokec5 \
+\cb3         \cf7 \strokec7 .glow-card\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 background:\cf0 \strokec5  \cf11 \strokec11 rgba(\cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 0.92\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 backdrop-filter:\cf0 \strokec5  \cf11 \strokec11 blur(\cf12 \strokec12 12px\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 -webkit-backdrop-filter:\cf0 \strokec5  \cf11 \strokec11 blur(\cf12 \strokec12 12px\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 box-shadow:\cf0 \strokec5  \cf12 \strokec12 0\cf0 \strokec5  \cf12 \strokec12 12px\cf0 \strokec5  \cf12 \strokec12 35px\cf0 \strokec5  \cf12 \strokec12 -8px\cf0 \strokec5  \cf11 \strokec11 rgba(\cf12 \strokec12 212\cf0 \strokec5 , \cf12 \strokec12 163\cf0 \strokec5 , \cf12 \strokec12 115\cf0 \strokec5 , \cf12 \strokec12 0.22\cf11 \strokec11 )\cf0 \strokec5 , \cf12 \strokec12 0\cf0 \strokec5  \cf12 \strokec12 4px\cf0 \strokec5  \cf12 \strokec12 12px\cf0 \strokec5  \cf11 \strokec11 rgba(\cf12 \strokec12 0\cf0 \strokec5 , \cf12 \strokec12 0\cf0 \strokec5 , \cf12 \strokec12 0\cf0 \strokec5 , \cf12 \strokec12 0.03\cf11 \strokec11 )\cf0 \strokec5 , \cf11 \strokec11 inset\cf0 \strokec5  \cf12 \strokec12 0\cf0 \strokec5  \cf12 \strokec12 0\cf0 \strokec5  \cf12 \strokec12 15px\cf0 \strokec5  \cf11 \strokec11 rgba(\cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 0.9\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 border:\cf0 \strokec5  \cf12 \strokec12 1px\cf0 \strokec5  \cf11 \strokec11 solid\cf0 \strokec5  \cf11 \strokec11 rgba(\cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 255\cf0 \strokec5 , \cf12 \strokec12 0.95\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 /* \uc0\u25722 \u30090 \u38754 \u26495 \u24179 \u28369 \u21205 \u30059  */\cf0 \cb1 \strokec5 \
+\cb3         \cf7 \strokec7 .accordion-content\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 display:\cf0 \strokec5  \cf11 \strokec11 grid\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 grid-template-rows:\cf0 \strokec5  \cf12 \strokec12 0fr\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 transition:\cf0 \strokec5  \cf11 \strokec11 grid-template-rows\cf0 \strokec5  \cf12 \strokec12 0.35s\cf0 \strokec5  \cf11 \strokec11 cubic-bezier(\cf12 \strokec12 0.4\cf0 \strokec5 , \cf12 \strokec12 0\cf0 \strokec5 , \cf12 \strokec12 0.2\cf0 \strokec5 , \cf12 \strokec12 1\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf7 \strokec7 .accordion-content.open\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 grid-template-rows:\cf0 \strokec5  \cf12 \strokec12 1fr\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf7 \strokec7 .accordion-inner\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 overflow:\cf0 \strokec5  \cf11 \strokec11 hidden\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 /* \uc0\u34920 \u21934 \u27396 \u20301 \u21205 \u24907 \u23637 \u38283 \u21205 \u30059  */\cf0 \cb1 \strokec5 \
+\cb3         \cf7 \strokec7 .conditional-field\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 transition:\cf0 \strokec5  \cf11 \strokec11 all\cf0 \strokec5  \cf12 \strokec12 0.4s\cf0 \strokec5  \cf11 \strokec11 cubic-bezier(\cf12 \strokec12 0.4\cf0 \strokec5 , \cf12 \strokec12 0\cf0 \strokec5 , \cf12 \strokec12 0.2\cf0 \strokec5 , \cf12 \strokec12 1\cf11 \strokec11 )\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 max-height:\cf0 \strokec5  \cf12 \strokec12 0\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 opacity:\cf0 \strokec5  \cf12 \strokec12 0\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 overflow:\cf0 \strokec5  \cf11 \strokec11 hidden\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 margin-top:\cf0 \strokec5  \cf12 \strokec12 0\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf7 \strokec7 .conditional-field.visible\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 max-height:\cf0 \strokec5  \cf12 \strokec12 300px\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 opacity:\cf0 \strokec5  \cf12 \strokec12 1\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 margin-top:\cf0 \strokec5  \cf12 \strokec12 1.5rem\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 /* \uc0\u38577 \u34255 \u21407 \u29983 \u25976 \u23383 \u36664 \u20837 \u26694 \u19978 \u19979 \u31661 \u38957  */\cf0 \cb1 \strokec5 \
+\cb3         \cf7 \strokec7 input\cf0 \strokec5 [\cf11 \strokec11 type\cf0 \strokec5 =\cf10 \strokec10 "number"\cf0 \strokec5 ]\cf7 \strokec7 ::-webkit-inner-spin-button\cf0 \strokec5 ,\cb1 \
+\cb3         \cf7 \strokec7 input\cf0 \strokec5 [\cf11 \strokec11 type\cf0 \strokec5 =\cf10 \strokec10 "number"\cf0 \strokec5 ]\cf7 \strokec7 ::-webkit-outer-spin-button\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 -webkit-appearance:\cf0 \strokec5  \cf11 \strokec11 none\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 margin:\cf0 \strokec5  \cf12 \strokec12 0\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf7 \strokec7 input\cf0 \strokec5 [\cf11 \strokec11 type\cf0 \strokec5 =\cf10 \strokec10 "number"\cf0 \strokec5 ] \{\cb1 \
+\cb3             \cf4 \strokec4 -moz-appearance:\cf0 \strokec5  \cf11 \strokec11 textfield\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 body\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "antialiased selection:bg-morandi-gold/30 selection:text-morandi-charcoal"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf9 \strokec9 <!-- 1. \uc0\u38914 \u31471 \u22266 \u23450 \u27611 \u29627 \u29827 \u36074 \u24863 \u23566 \u33322 \u21015  -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 header\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "fixed top-0 left-0 right-0 z-50 bg-white/75 backdrop-blur-md border-b border-morandi-gold/20 transition-all duration-300"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#home"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-xl sm:text-2xl font-semibold tracking-widest text-morandi-charcoal uppercase"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 S \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-morandi-gold"\cf6 \strokec6 >\cf0 \strokec5 &amp;\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  Z\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 nav\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex items-center space-x-5 sm:space-x-8 text-xs sm:text-sm tracking-widest font-medium"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#about"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-morandi-charcoal hover:text-morandi-gold transition-colors py-2"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u38364 \u26044 \u25105 \u20497 \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#details"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-morandi-charcoal hover:text-morandi-gold transition-colors py-2"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u23130 \u31150 \u35443 \u24773 \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#rsvp"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "px-4 py-1.5 rounded-full bg-morandi-gold text-white hover:bg-morandi-goldDark transition-all shadow-sm"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u20986 \u24109 \u22238 \u20989 \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 nav\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 header\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- 2. \uc0\u39318 \u38913 \u20840 \u34722 \u24149 \u23553 \u38754 \u32972 \u26223  -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "home"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "relative w-full min-h-screen flex flex-col items-center justify-center text-center px-4 overflow-hidden"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 <!-- \uc0\u23553 \u38754 \u32972 \u26223 \u22294 \u33287 \u26580 \u21644 \u26262 \u38525 \u36974 \u32617  -->\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "absolute inset-0 z-0"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 img\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://i.postimg.cc/6pjc4Pp0/S-79593480.jpg"\cf0 \strokec5  \cb1 \
+\cb3                  \cf4 \strokec4 alt\cf6 \strokec6 =\cf8 \strokec8 "Shaoqi & Ziluo Wedding Cover"\cf0 \strokec5  \cb1 \
+\cb3                  \cf4 \strokec4 onerror\cf6 \strokec6 =\cf8 \strokec8 "this.src='https://placehold.co/1920x1080/d4a373/ffffff?text=Shaoqi+%26+Ziluo'"\cf0 \cb1 \strokec5 \
+\cb3                  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full h-full object-cover object-[center_20%] scale-105 transition-transform duration-1000"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "absolute inset-0 bg-gradient-to-b from-black/45 via-black/30 to-morandi-cream"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf9 \strokec9 <!-- \uc0\u23553 \u38754 \u25991 \u23383 \u20839 \u23481  -->\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "relative z-10 max-w-4xl mx-auto mt-12 text-white px-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn italic text-lg sm:text-2xl tracking-[0.2em] text-white/90 mb-3 drop-shadow"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 you are my always\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h1\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-4xl sm:text-6xl md:text-8xl font-medium tracking-wider uppercase mb-6 drop-shadow-md whitespace-nowrap"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 shaoqi\cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-morandi-gold font-normal italic mx-1"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u65286 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 ziluo\cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 h1\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "inline-flex items-center space-x-4 px-6 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/30 text-sm sm:text-base tracking-[0.25em] font-light"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 2027\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-1.5 h-1.5 rounded-full bg-white/90"\cf6 \strokec6 ></\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 02\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-1.5 h-1.5 rounded-full bg-white/90"\cf6 \strokec6 ></\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 08\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf9 \strokec9 <!-- \uc0\u21521 \u19979 \u28369 \u21205 \u25552 \u31034  -->\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 a\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "#about"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "absolute bottom-8 z-10 text-morandi-charcoal/70 hover:text-morandi-gold transition-colors animate-bounce"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 svg\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-6 h-6"\cf0 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf8 \strokec8 "none"\cf0 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf8 \strokec8 "currentColor"\cf0 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf8 \strokec8 "0 0 24 24"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "1.5"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M19 14l-7 7m0 0l-7-7m7 7V3"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 svg\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 a\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- 3. \uc0\u38364 \u26044 \u25105 \u20497  & \u34269 \u34899 \u24863 \u20498 \u25976 \u35336 \u26178 \u22120  -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "about"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "py-20 sm:py-28 px-4 max-w-4xl mx-auto text-center"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mb-14"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-sm tracking-[0.3em] uppercase text-morandi-sage font-semibold block mb-2"\cf6 \strokec6 >\cf0 \strokec5 Save The Date\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-2xl sm:text-3xl font-medium tracking-widest text-morandi-charcoal mb-6"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u35488 \u25711 \u36992 \u35531 \u24744 \u35211 \u35657 \u25105 \u20497 \u30340 \u24184 \u31119 \u26178 \u21051 \cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-12 h-[1px] bg-morandi-gold mx-auto mb-6"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-morandi-muted text-sm sm:text-base leading-relaxed max-w-xl mx-auto font-light"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \uc0\u24478 \u30456 \u36935 \u30340 \u37027 \u19968 \u21051 \u36215 \u65292 \u26178 \u38291 \u20415 \u26377 \u20102 \u28331 \u26580 \u30340 \u24418 \u29376 \u12290 \cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \uc0\u22312  2027 \u24180 \u21021 \u26149 \u30340 \u26262 \u38525 \u19979 \u65292 \u25105 \u20497 \u27770 \u23450 \u25884 \u25163 \u27493 \u20837 \u20154 \u29983 \u30340 \u19979 \u19968 \u27573 \u26053 \u31243 \u12290 \cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \uc0\u26399 \u24453 \u22312 \u23631 \u26481 \u30340 \u24494 \u39080 \u33287 \u31069 \u31119 \u20013 \u65292 \u33287 \u26368 \u37325 \u35201 \u30340 \u24744 \u30456 \u32858 \u12290 \cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf9 \strokec9 <!-- \uc0\u34269 \u34899 \u24863 \u20498 \u25976 \u35336 \u26178 \u22120 \u65306 \u29544 \u31435 \u30333 \u33394 \u24494 \u20809 \u21345 \u29255  + \u22402 \u30452 \u32048 \u32218 \u20998 \u38548  -->\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mt-10"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn italic text-lg text-morandi-goldDark mb-6 tracking-wider"\cf6 \strokec6 >\cf0 \strokec5 Counting down to forever\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "countdown-container"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 max-w-2xl mx-auto"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf9 \strokec9 <!-- \uc0\u22825  Days -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "glow-card rounded-2xl py-4 px-3 sm:py-5 sm:px-4 flex items-center justify-center transition-transform hover:-translate-y-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "cd-days"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-3xl sm:text-4xl font-semibold text-morandi-charcoal w-12 sm:w-14 text-right pr-2.5 sm:pr-3"\cf6 \strokec6 >\cf0 \strokec5 000\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "h-7 sm:h-8 w-[1px] bg-morandi-gold/45"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pl-2.5 sm:pl-3 text-left"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs sm:text-sm font-medium text-morandi-charcoal leading-tight"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u22825 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block font-serifEn text-[10px] sm:text-xs uppercase tracking-widest text-morandi-sage"\cf6 \strokec6 >\cf0 \strokec5 Days\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- \uc0\u26178  Hours -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "glow-card rounded-2xl py-4 px-3 sm:py-5 sm:px-4 flex items-center justify-center transition-transform hover:-translate-y-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "cd-hours"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-3xl sm:text-4xl font-semibold text-morandi-charcoal w-12 sm:w-14 text-right pr-2.5 sm:pr-3"\cf6 \strokec6 >\cf0 \strokec5 00\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "h-7 sm:h-8 w-[1px] bg-morandi-gold/45"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pl-2.5 sm:pl-3 text-left"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs sm:text-sm font-medium text-morandi-charcoal leading-tight"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u26178 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block font-serifEn text-[10px] sm:text-xs uppercase tracking-widest text-morandi-sage"\cf6 \strokec6 >\cf0 \strokec5 Hours\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- \uc0\u20998  Mins -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "glow-card rounded-2xl py-4 px-3 sm:py-5 sm:px-4 flex items-center justify-center transition-transform hover:-translate-y-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "cd-minutes"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-3xl sm:text-4xl font-semibold text-morandi-charcoal w-12 sm:w-14 text-right pr-2.5 sm:pr-3"\cf6 \strokec6 >\cf0 \strokec5 00\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "h-7 sm:h-8 w-[1px] bg-morandi-gold/45"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pl-2.5 sm:pl-3 text-left"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs sm:text-sm font-medium text-morandi-charcoal leading-tight"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u20998 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block font-serifEn text-[10px] sm:text-xs uppercase tracking-widest text-morandi-sage"\cf6 \strokec6 >\cf0 \strokec5 Mins\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- \uc0\u31186  Secs -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "glow-card rounded-2xl py-4 px-3 sm:py-5 sm:px-4 flex items-center justify-center transition-transform hover:-translate-y-1"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "cd-seconds"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-3xl sm:text-4xl font-semibold text-morandi-goldDark w-12 sm:w-14 text-right pr-2.5 sm:pr-3"\cf6 \strokec6 >\cf0 \strokec5 00\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "h-7 sm:h-8 w-[1px] bg-morandi-gold/45"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pl-2.5 sm:pl-3 text-left"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-xs sm:text-sm font-medium text-morandi-charcoal leading-tight"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u31186 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block font-serifEn text-[10px] sm:text-xs uppercase tracking-widest text-morandi-sage"\cf6 \strokec6 >\cf0 \strokec5 Secs\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- 4. \uc0\u23130 \u31150 \u35443 \u24773 \u65306 \u22402 \u30452  V-Card \u35373 \u35336  + \u25722 \u30090 \u24335 \u20132 \u36890 \u25351 \u24341  -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "details"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "py-16 sm:py-24 px-4 bg-morandi-sand/60 border-y border-morandi-gold/15"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-2xl mx-auto"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-center mb-14"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-sm tracking-[0.3em] uppercase text-morandi-goldDark font-semibold block mb-2"\cf6 \strokec6 >\cf0 \strokec5 Wedding Details\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-2xl sm:text-3xl font-medium tracking-widest text-morandi-charcoal"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u23130 \u31150 \u27969 \u31243 \u33287 \u22320 \u40670 \cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm text-morandi-muted mt-2 tracking-wider"\cf6 \strokec6 >\cf0 \strokec5 2027\uc0\u24180 02\u26376 08\u26085 \u65288 \u26143 \u26399 \u19968 \u65289 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf9 \strokec9 <!-- \uc0\u22402 \u30452  V-Card \u23481 \u22120  -->\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "space-y-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 \cf9 \strokec9 <!-- V-Card 1: \uc0\u35657 \u23130 \u20736 \u24335  -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-white rounded-3xl p-6 sm:p-10 shadow-[0_10px_30px_rgba(0,0,0,0.04)] border border-morandi-gold/20 relative overflow-hidden"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-morandi-gold to-morandi-sage"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex flex-col items-center text-center"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "px-4 py-1 rounded-full bg-morandi-gold/15 text-morandi-goldDark font-serifEn text-xs tracking-[0.2em] uppercase font-semibold mb-3"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             Part I \'b7 Ceremony\cb1 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 h3\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl sm:text-2xl font-semibold tracking-widest text-morandi-charcoal mb-2"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u35657 \u23130 \u20736 \u24335 \cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-2xl sm:text-3xl font-medium text-morandi-goldDark tracking-wider mb-5"\cf6 \strokec6 >\cf0 \strokec5 09:30 \uc0\u38283 \u22987 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cb1 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full bg-morandi-cream rounded-2xl p-4 sm:p-5 mb-6 border border-morandi-gold/10"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-semibold text-base sm:text-lg text-morandi-charcoal mb-1.5"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u26216 \u38706 \u28193 \u20551 \u26449 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm text-morandi-muted mb-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \uc0\u33836 \u24018 \u21253 \u26847 \u27665 \u23487 \u12539 \u22296 \u39636 \u20303 \u23487 \u12539 \u28900 \u32905 KTV\cb1 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm text-morandi-charcoal/90 font-medium"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap"\cf6 \strokec6 >\cf0 \strokec5 923\uc0\u23631 \u26481 \u32291 \u33836 \u24018 \u37129 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 ><\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u33836 \u37329 \u26449 \u20445 \u23433 \u36335 82\u34399 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                         \cf9 \strokec9 <!-- \uc0\u25722 \u30090 \u24335 \u38754 \u26495  (Accordion): \u35657 \u23130 \u20736 \u24335 \u20132 \u36890 \u25351 \u24341  -->\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full border-t border-morandi-sand pt-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf8 \strokec8 "toggleAccordion('acc-ceremony', this)"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full flex items-center justify-between py-2.5 px-4 rounded-xl bg-morandi-sage/10 hover:bg-morandi-sage/20 text-morandi-charcoal transition-colors text-sm font-medium"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex items-center space-x-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 svg\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-4 h-4 text-morandi-sageDark"\cf0 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf8 \strokec8 "none"\cf0 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf8 \strokec8 "currentColor"\cf0 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf8 \strokec8 "0 0 24 24"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M15 11a3 3 0 11-6 0 3 3 0 016 0z"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 </\cf7 \strokec7 svg\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u35657 \u23130 \u20736 \u24335 \u20132 \u36890 \u25351 \u24341 \u33287 \u20572 \u36554 \u36039 \u35338 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 svg\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-4 h-4 text-morandi-sageDark transform transition-transform duration-300 accordion-icon"\cf0 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf8 \strokec8 "none"\cf0 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf8 \strokec8 "currentColor"\cf0 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf8 \strokec8 "0 0 24 24"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M19 9l-7 7-7-7"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 </\cf7 \strokec7 svg\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "acc-ceremony"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "accordion-content text-left"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "accordion-inner"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pt-4 pb-1 px-2 space-y-3.5 text-xs sm:text-sm text-morandi-charcoal/85 leading-relaxed"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-morandi-cream/80 p-3.5 rounded-xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-semibold text-morandi-goldDark mb-1"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u55357 \u56983  \u33258 \u34892 \u38283 \u36554 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \strokec5 \uc0\u34892 \u39387 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u22283 \u36947 3\u34399 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u65288 \u31119 \u29246 \u25705 \u27801 \u39640 \u36895 \u20844 \u36335 \u65289 \u19979  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u40607 \u27931 \u20132 \u27969 \u36947 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \uc0\u25110  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u31481 \u30000 \u31995 \u32113 \u20132 \u27969 \u36947 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u65292 \u25509 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u21488 1\u32218 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u24448 \u33836 \u24018 \u26041 \u21521 \u65292 \u36681 \u20837 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u32291 \u36947 185\u32218 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u65288 \u27839 \u23665 \u20844 \u36335 \u65289 \u33267 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u33836 \u37329 \u26449 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u20445 \u23433 \u36335 82\u34399 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \uc0\u21363 \u21487 \u25269 \u36948 \u12290 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-morandi-cream/80 p-3.5 rounded-xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-semibold text-morandi-sageDark mb-1"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u55357 \u56966  \u22823 \u30526 \u36939 \u36664 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \strokec5 \uc0\u25645 \u20056 \u21488 \u37941 \u33267  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u28526 \u24030 \u28779 \u36554 \u31449 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \uc0\u25110  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u23631 \u26481 \u28779 \u36554 \u31449 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u65292 \u36681 \u20056 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u23631 \u26481 \u23458 \u36939 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u65288 \u24448 \u33836 \u37329 \u26041 \u21521 \u65289 \u33267  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u33836 \u37329 \u32854 \u27597 \u32854 \u27583 \u31449 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \uc0\u19979 \u36554 \u65292 \u27493 \u34892 \u32004  5 \u20998 \u37912 \u21363 \u36948  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u26216 \u38706 \u28193 \u20551 \u26449 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u12290 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-morandi-cream/80 p-3.5 rounded-xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-semibold text-morandi-charcoal mb-1"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u55356 \u56703 \u65039  \u20572 \u36554 \u36039 \u35338 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \strokec5 \uc0\u28193 \u20551 \u26449 \u22290 \u21312 \u20839 \u20633 \u26377 \u36020 \u36051 \u20572 \u36554 \u22580 \u65292 \u20381 \u29694 \u22580 \u24037 \u20316 \u20154 \u21729 \u24341 \u23566 \u20572 \u25918 \u12290 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- V-Card 2: \uc0\u24184 \u31119 \u21320 \u23476  -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-white rounded-3xl p-6 sm:p-10 shadow-[0_10px_30px_rgba(0,0,0,0.04)] border border-morandi-sage/25 relative overflow-hidden"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-morandi-sage to-morandi-gold"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex flex-col items-center text-center"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "px-4 py-1 rounded-full bg-morandi-sage/15 text-morandi-sageDark font-serifEn text-xs tracking-[0.2em] uppercase font-semibold mb-3"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             Part II \'b7 Banquet\cb1 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 h3\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl sm:text-2xl font-semibold tracking-widest text-morandi-charcoal mb-2"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u24184 \u31119 \u21320 \u23476 \cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-2xl sm:text-3xl font-medium text-morandi-sageDark tracking-wider mb-5"\cf6 \strokec6 >\cf0 \strokec5 12:00 \uc0\u38283 \u22987 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cb1 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full bg-morandi-cream rounded-2xl p-4 sm:p-5 mb-6 border border-morandi-sage/15"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-semibold text-base sm:text-lg text-morandi-charcoal mb-1.5"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u33836 \u23433 \u22283 \u23567 \u39080 \u38632 \u29699 \u22580 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm text-morandi-charcoal/90 font-medium"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u23631 \u26481 \u32291 \u27888 \u27494 \u37129 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 ><\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u33836 \u23433 \u26449 1\u34399 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                         \cf9 \strokec9 <!-- \uc0\u25722 \u30090 \u24335 \u38754 \u26495  (Accordion): \u21320 \u23476 \u20132 \u36890 \u25351 \u24341  -->\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full border-t border-morandi-sand pt-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf8 \strokec8 "toggleAccordion('acc-banquet', this)"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full flex items-center justify-between py-2.5 px-4 rounded-xl bg-morandi-gold/10 hover:bg-morandi-gold/20 text-morandi-charcoal transition-colors text-sm font-medium"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex items-center space-x-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 svg\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-4 h-4 text-morandi-goldDark"\cf0 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf8 \strokec8 "none"\cf0 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf8 \strokec8 "currentColor"\cf0 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf8 \strokec8 "0 0 24 24"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M15 11a3 3 0 11-6 0 3 3 0 016 0z"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 </\cf7 \strokec7 svg\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u21320 \u23476 \u26371 \u22580 \u20132 \u36890 \u25351 \u24341 \u33287 \u20572 \u36554 \u36039 \u35338 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 svg\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-4 h-4 text-morandi-goldDark transform transition-transform duration-300 accordion-icon"\cf0 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf8 \strokec8 "none"\cf0 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf8 \strokec8 "currentColor"\cf0 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf8 \strokec8 "0 0 24 24"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M19 9l-7 7-7-7"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 </\cf7 \strokec7 svg\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "acc-banquet"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "accordion-content text-left"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "accordion-inner"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pt-4 pb-1 px-2 space-y-3.5 text-xs sm:text-sm text-morandi-charcoal/85 leading-relaxed"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-morandi-cream/80 p-3.5 rounded-xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-semibold text-morandi-sageDark mb-1"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u10024  \u20736 \u24335 \u21069 \u24448 \u21320 \u23476 \u36335 \u32218 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \strokec5 \uc0\u30001 \u35657 \u23130 \u22320 \u40670  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u26216 \u38706 \u28193 \u20551 \u26449 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \uc0\u20986 \u30332 \u65292 \u27839 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u32291 \u36947 185\u32218 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u65288 \u27839 \u23665 \u20844 \u36335 \u65289 \u24448 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u27888 \u27494 \u37129 \u33836 \u23433 \u26449 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u26041 \u21521 \u34892 \u39387 \u65292 \u36554 \u31243 \u32004  8 \u20998 \u37912 \u21363 \u21487 \u25269 \u36948  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u33836 \u23433 \u22283 \u23567 \u39080 \u38632 \u29699 \u22580 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u12290 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-morandi-cream/80 p-3.5 rounded-xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-semibold text-morandi-goldDark mb-1"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u55357 \u56983  \u33258 \u34892 \u38283 \u36554 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 ><\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u22283 \u36947 3\u34399 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u19979  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u28526 \u24030 \u20132 \u27969 \u36947 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \uc0\u25509 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u21488 1\u32218 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u24448 \u21335 \u65292 \u24038 \u36681 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u23631 106\u37129 \u36947 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u24448 \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u27888 \u27494 \u33836 \u23433 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u26041 \u21521 \u30452 \u34892 \u33267  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "no-wrap font-medium"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u33836 \u23433 \u36335 1\u34399 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u12290 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-morandi-cream/80 p-3.5 rounded-xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-semibold text-morandi-charcoal mb-1"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u55356 \u56703 \u65039  \u20572 \u36554 \u36039 \u35338 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                             \cf6 \strokec6 <\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \strokec5 \uc0\u26657 \u22290 \u21608 \u37002 \u21450 \u25351 \u23450 \u21312 \u22495 \u35373 \u26377 \u33256 \u26178 \u20572 \u36554 \u20301 \u65292 \u29694 \u22580 \u23559 \u26377 \u24341 \u23566 \u20154 \u21729 \u21332 \u21161 \u23433 \u25490 \u20572 \u36554 \u12290 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- 5. \uc0\u20986 \u24109 \u22238 \u20989  RSVP \u34920 \u21934  (\u38577 \u34255 \u24335  Iframe \u25552 \u20132 \u25216 \u34899 ) -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 section\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "rsvp"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "py-20 sm:py-28 px-4 max-w-2xl mx-auto"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-center mb-12"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-sm tracking-[0.3em] uppercase text-morandi-goldDark font-semibold block mb-2"\cf6 \strokec6 >\cf0 \strokec5 R.S.V.P.\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-2xl sm:text-3xl font-medium tracking-widest text-morandi-charcoal mb-3"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u20986 \u24109 \u24847 \u39000 \u22238 \u20989 \cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs sm:text-sm text-morandi-muted"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u35531 \u26044  2027\u24180 01\u26376 15\u26085  \u21069 \u22635 \u23531 \u23436 \u30050 \u65292 \u20197 \u20415 \u28858 \u24744 \u23433 \u25490 \u24109 \u27425 \u33287 \u21916 \u24086 \u23492 \u36865 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-white rounded-3xl p-6 sm:p-10 shadow-[0_15px_40px_rgba(212,163,115,0.12)] border border-morandi-gold/25"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 <!-- \uc0\u38577 \u34255 \u24335  Iframe \u29992 \u26044 \u25509 \u25910  Google Forms \u22238 \u25033 \u32780 \u19981 \u36339 \u36681 \u38913 \u38754  -->\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 iframe\cf0 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "hidden_iframe"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "hidden_iframe"\cf0 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf8 \strokec8 "display:none;"\cf6 \strokec6 ></\cf7 \strokec7 iframe\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 form\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "rsvp-form"\cf0 \strokec5  \cb1 \
+\cb3                   \cf4 \strokec4 action\cf6 \strokec6 =\cf8 \strokec8 "https://docs.google.com/forms/d/e/1FAIpQLSf1K6AovY8Ic8W1_cSZ4fjq3dfLWr4X_VOBuMxKn75jsXHIHg/formResponse"\cf0 \strokec5  \cb1 \
+\cb3                   \cf4 \strokec4 method\cf6 \strokec6 =\cf8 \strokec8 "POST"\cf0 \strokec5  \cb1 \
+\cb3                   \cf4 \strokec4 target\cf6 \strokec6 =\cf8 \strokec8 "hidden_iframe"\cf0 \cb1 \strokec5 \
+\cb3                   \cf4 \strokec4 onsubmit\cf6 \strokec6 =\cf8 \strokec8 "handleFormSubmit(event)"\cf0 \cb1 \strokec5 \
+\cb3                   \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "space-y-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- 1. \uc0\u22995 \u21517  NAME (entry.1810503997) -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "field-name"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-morandi-charcoal mb-2 tracking-wider"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \uc0\u22995 \u21517  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-xs uppercase tracking-widest text-morandi-goldDark ml-1"\cf6 \strokec6 >\cf0 \strokec5 NAME\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-red-400"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "text"\cf0 \strokec5  \cb1 \
+\cb3                            \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "field-name"\cf0 \strokec5  \cb1 \
+\cb3                            \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "entry.1810503997"\cf0 \strokec5  \cb1 \
+\cb3                            \cf4 \strokec4 required\cf0 \strokec5  \cb1 \
+\cb3                            \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u35531 \u36664 \u20837 \u24744 \u30340 \u30495 \u23526 \u22995 \u21517 "\cf0 \cb1 \strokec5 \
+\cb3                            \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full px-4 py-3 rounded-xl bg-morandi-cream border border-morandi-gold/30 focus:border-morandi-gold focus:ring-2 focus:ring-morandi-gold/20 outline-none transition-all text-sm text-morandi-charcoal"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- 2. \uc0\u38651 \u23376 \u20449 \u31665  EMAIL (entry.858617348) -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "field-email"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-morandi-charcoal mb-2 tracking-wider"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \uc0\u38651 \u23376 \u20449 \u31665  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-xs uppercase tracking-widest text-morandi-goldDark ml-1"\cf6 \strokec6 >\cf0 \strokec5 EMAIL\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-red-400"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "email"\cf0 \strokec5  \cb1 \
+\cb3                            \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "field-email"\cf0 \strokec5  \cb1 \
+\cb3                            \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "entry.858617348"\cf0 \strokec5  \cb1 \
+\cb3                            \cf4 \strokec4 required\cf0 \strokec5  \cb1 \
+\cb3                            \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "example@email.com"\cf0 \cb1 \strokec5 \
+\cb3                            \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full px-4 py-3 rounded-xl bg-morandi-cream border border-morandi-gold/30 focus:border-morandi-gold focus:ring-2 focus:ring-morandi-gold/20 outline-none transition-all text-sm text-morandi-charcoal"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- 3. \uc0\u33287 \u26032 \u20154 \u38364 \u20418  RELATIONSHIP (entry.957323488) - \u19979 \u25289 \u36984 \u21934 \u20445 \u25345 \u32020 \u20013 \u25991  -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "field-relation"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-morandi-charcoal mb-2 tracking-wider"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \uc0\u33287 \u26032 \u20154 \u38364 \u20418  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-xs uppercase tracking-widest text-morandi-goldDark ml-1"\cf6 \strokec6 >\cf0 \strokec5 RELATIONSHIP\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-red-400"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "relative"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 select\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "field-relation"\cf0 \strokec5  \cb1 \
+\cb3                                 \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "entry.957323488"\cf0 \strokec5  \cb1 \
+\cb3                                 \cf4 \strokec4 required\cf0 \cb1 \strokec5 \
+\cb3                                 \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full px-4 py-3 rounded-xl bg-morandi-cream border border-morandi-gold/30 focus:border-morandi-gold focus:ring-2 focus:ring-morandi-gold/20 outline-none transition-all text-sm text-morandi-charcoal appearance-none"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 ""\cf0 \strokec5  \cf4 \strokec4 disabled\cf0 \strokec5  \cf4 \strokec4 selected\cf6 \strokec6 >\cf0 \strokec5 \uc0\u35531 \u36984 \u25799 \u33287 \u26032 \u20154 \u30340 \u38364 \u20418 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u30007 \u26041 \u23478 \u20154 \u35242 \u25114 "\cf6 \strokec6 >\cf0 \strokec5 \uc0\u30007 \u26041 \u23478 \u20154 \u35242 \u25114 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u30007 \u26041 \u21516 \u23416 \u12289 \u22909 \u21451 "\cf6 \strokec6 >\cf0 \strokec5 \uc0\u30007 \u26041 \u21516 \u23416 \u12289 \u22909 \u21451 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u22899 \u26041 \u23478 \u20154 \u35242 \u25114 "\cf6 \strokec6 >\cf0 \strokec5 \uc0\u22899 \u26041 \u23478 \u20154 \u35242 \u25114 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u22899 \u26041 \u21516 \u23416 \u12289 \u22909 \u21451 "\cf6 \strokec6 >\cf0 \strokec5 \uc0\u22899 \u26041 \u21516 \u23416 \u12289 \u22909 \u21451 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 select\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-morandi-goldDark"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 svg\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-4 h-4"\cf0 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf8 \strokec8 "none"\cf0 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf8 \strokec8 "currentColor"\cf0 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf8 \strokec8 "0 0 24 24"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M19 9l-7 7-7-7"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 svg\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- \uc0\u20154 \u25976 \u22635 \u23531 \u21312 \u22602 \u65306 \u38617 \u27396 \u20006 \u25490  -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-1 sm:grid-cols-2 gap-5"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 <!-- 4. \uc0\u21443 \u21152 \u35657 \u23130 \u20736 \u24335 \u20154 \u25976  CEREMONY GUESTS (entry.283191950) -->\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "field-ceremony-count"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-morandi-charcoal mb-2 tracking-wider"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \uc0\u21443 \u21152 \u35657 \u23130 \u20736 \u24335 \u20154 \u25976  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-xs uppercase tracking-widest text-morandi-sageDark block sm:inline sm:ml-1"\cf6 \strokec6 >\cf0 \strokec5 CEREMONY GUESTS\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-red-400"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "number"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "field-ceremony-count"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "entry.283191950"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 min\cf6 \strokec6 =\cf8 \strokec8 "0"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 max\cf6 \strokec6 =\cf8 \strokec8 "20"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 required\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u19981 \u21443 \u21152 \u35531 \u22635  0"\cf0 \cb1 \strokec5 \
+\cb3                                \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full px-4 py-3 rounded-xl bg-morandi-cream border border-morandi-gold/30 focus:border-morandi-gold focus:ring-2 focus:ring-morandi-gold/20 outline-none transition-all text-sm text-morandi-charcoal"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                     \cf9 \strokec9 <!-- 5. \uc0\u21443 \u21152 \u21320 \u23476 \u20154 \u25976  BANQUET GUESTS (entry.365730360) -->\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "field-banquet-count"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-morandi-charcoal mb-2 tracking-wider"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \uc0\u21443 \u21152 \u21320 \u23476 \u20154 \u25976  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-xs uppercase tracking-widest text-morandi-sageDark block sm:inline sm:ml-1"\cf6 \strokec6 >\cf0 \strokec5 BANQUET GUESTS\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-red-400"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "number"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "field-banquet-count"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "entry.365730360"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 min\cf6 \strokec6 =\cf8 \strokec8 "0"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 max\cf6 \strokec6 =\cf8 \strokec8 "20"\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 required\cf0 \strokec5  \cb1 \
+\cb3                                \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u19981 \u21443 \u21152 \u35531 \u22635  0"\cf0 \cb1 \strokec5 \
+\cb3                                \cf4 \strokec4 oninput\cf6 \strokec6 =\cf8 \strokec8 "checkBanquetLogic()"\cf0 \cb1 \strokec5 \
+\cb3                                \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full px-4 py-3 rounded-xl bg-morandi-cream border border-morandi-gold/30 focus:border-morandi-gold focus:ring-2 focus:ring-morandi-gold/20 outline-none transition-all text-sm text-morandi-charcoal"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- 6. \uc0\u21916 \u24086 \u23492 \u36865 \u26041 \u24335  INVITATION TYPE (entry.1202785725) - \u26234 \u33021 \u34920 \u21934 \u37007 \u36655 \u65306 \u20677 \u22312 \u21443 \u21152 \u21320 \u23476 \u20154 \u25976  > 0 \u26178 \u39023 \u31034  -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "conditional-invitation-box"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "conditional-field"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "p-4 sm:p-5 rounded-2xl bg-morandi-sage/10 border border-morandi-sage/25"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "field-invitation"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-morandi-charcoal mb-2 tracking-wider"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \uc0\u21916 \u24086 \u23492 \u36865 \u26041 \u24335  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-xs uppercase tracking-widest text-morandi-sageDark ml-1"\cf6 \strokec6 >\cf0 \strokec5 INVITATION TYPE\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-red-400"\cf6 \strokec6 >\cf0 \strokec5 *\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "relative"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 select\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "field-invitation"\cf0 \strokec5  \cb1 \
+\cb3                                     \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "entry.1202785725"\cf0 \strokec5  \cb1 \
+\cb3                                     \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full px-4 py-3 rounded-xl bg-white border border-morandi-sage/30 focus:border-morandi-sage focus:ring-2 focus:ring-morandi-sage/20 outline-none transition-all text-sm text-morandi-charcoal appearance-none"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 ""\cf0 \strokec5  \cf4 \strokec4 disabled\cf0 \strokec5  \cf4 \strokec4 selected\cf6 \strokec6 >\cf0 \strokec5 \uc0\u35531 \u36984 \u25799 \u21916 \u24086 \u38936 \u21462 \u26041 \u24335 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u38651 \u23376 \u21916 \u24086 "\cf6 \strokec6 >\cf0 \strokec5 \uc0\u38651 \u23376 \u21916 \u24086 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u32025 \u26412 \u21916 \u24086 "\cf6 \strokec6 >\cf0 \strokec5 \uc0\u32025 \u26412 \u21916 \u24086 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u38651 \u23376 \u21916 \u24086 \u33287 \u32025 \u26412 \u21916 \u24086 \u30342 \u38656 \u35201 "\cf6 \strokec6 >\cf0 \strokec5 \uc0\u38651 \u23376 \u21916 \u24086 \u33287 \u32025 \u26412 \u21916 \u24086 \u30342 \u38656 \u35201 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 option\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u30342 \u19981 \u38656 \u35201 "\cf6 \strokec6 >\cf0 \strokec5 \uc0\u30342 \u19981 \u38656 \u35201 \cf6 \strokec6 </\cf7 \strokec7 option\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 select\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-morandi-sageDark"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 <\cf7 \strokec7 svg\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-4 h-4"\cf0 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf8 \strokec8 "none"\cf0 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf8 \strokec8 "currentColor"\cf0 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf8 \strokec8 "0 0 24 24"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                     \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M19 9l-7 7-7-7"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                                 \cf6 \strokec6 </\cf7 \strokec7 svg\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs text-morandi-muted mt-2"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u8251  \u33509 \u36984 \u25799 \u32025 \u26412 \u21916 \u24086 \u65292 \u27489 \u36814 \u26044 \u19979 \u26041 \u20633 \u35387 \u27396 \u30041 \u19979 \u24744 \u30340 \u25910 \u20214 \u22320 \u22336 \u33287 \u37109 \u36958 \u21312 \u34399 \u12290 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- 7. \uc0\u32102 \u26032 \u20154 \u30340 \u31069 \u31119 \u33287 \u20633 \u35387  MESSAGE & NOTES (entry.2010895669) -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "field-message"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-morandi-charcoal mb-2 tracking-wider"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \uc0\u32102 \u26032 \u20154 \u30340 \u31069 \u31119 \u33287 \u20633 \u35387  \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-xs uppercase tracking-widest text-morandi-goldDark ml-1"\cf6 \strokec6 >\cf0 \strokec5 MESSAGE &amp; NOTES\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 textarea\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "field-message"\cf0 \strokec5  \cb1 \
+\cb3                               \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "entry.2010895669"\cf0 \strokec5  \cb1 \
+\cb3                               \cf4 \strokec4 rows\cf6 \strokec6 =\cf8 \strokec8 "3"\cf0 \strokec5  \cb1 \
+\cb3                               \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "\uc0\u24819 \u23565 \u25105 \u20497 \u35498 \u30340 \u35441 \u25110 \u32025 \u26412 \u21916 \u24086 \u25910 \u20214 \u22320 \u22336 ..."\cf0 \cb1 \strokec5 \
+\cb3                               \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full px-4 py-3 rounded-xl bg-morandi-cream border border-morandi-gold/30 focus:border-morandi-gold focus:ring-2 focus:ring-morandi-gold/20 outline-none transition-all text-sm text-morandi-charcoal resize-none"\cf6 \strokec6 ></\cf7 \strokec7 textarea\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- \uc0\u36865 \u20986 \u25353 \u37397  -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "pt-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "submit"\cf0 \strokec5  \cb1 \
+\cb3                             \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "submit-btn"\cf0 \cb1 \strokec5 \
+\cb3                             \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full py-3.5 px-6 rounded-full bg-gradient-to-r from-morandi-gold to-morandi-goldDark hover:opacity-95 text-white font-medium tracking-[0.2em] text-sm sm:text-base shadow-lg shadow-morandi-gold/25 transition-all transform active:scale-[0.99]"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \uc0\u36865 \u20986 \u20986 \u24109 \u22238 \u20989 \cb1 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 form\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 section\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- \uc0\u38913 \u23614  Footer -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 footer\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "py-12 px-4 text-center border-t border-morandi-gold/15 bg-morandi-cream"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn text-2xl sm:text-3xl tracking-widest text-morandi-charcoal uppercase mb-2 whitespace-nowrap"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             shaoqi\cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-morandi-gold italic mx-1"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u65286 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 ziluo\cb1 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "font-serifEn italic text-sm text-morandi-muted tracking-widest mb-4"\cf6 \strokec6 >\cf0 \strokec5 you are my always \'b7 2027.02.08\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xs text-morandi-muted/70"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u26399 \u24453 \u33287 \u24744 \u22312 \u23631 \u26481 \u26262 \u38525 \u19979 \u30456 \u35211 \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 footer\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf9 \strokec9 <!-- \uc0\u33258 \u35330 \u25104 \u21151 \u25552 \u31034 \u35338 \u24687 \u24392 \u31383  (\u21462 \u20195  alert) -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "success-modal"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "fixed inset-0 z-50 hidden items-center justify-center px-4 bg-black/40 backdrop-blur-sm transition-opacity"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-white rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl border border-morandi-gold/30 transform transition-all"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-14 h-14 rounded-full bg-morandi-sage/15 text-morandi-sageDark flex items-center justify-center mx-auto mb-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 svg\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-7 h-7"\cf0 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf8 \strokec8 "none"\cf0 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf8 \strokec8 "currentColor"\cf0 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf8 \strokec8 "0 0 24 24"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 path\cf0 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf8 \strokec8 "round"\cf0 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf8 \strokec8 "2"\cf0 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf8 \strokec8 "M5 13l4 4L19 7"\cf6 \strokec6 ></\cf7 \strokec7 path\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 svg\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h3\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl font-semibold text-morandi-charcoal tracking-wider mb-2"\cf6 \strokec6 >\cf0 \strokec5 \uc0\u22238 \u20989 \u24050 \u25104 \u21151 \u36865 \u20986 \u65281 \cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-sm text-morandi-muted leading-relaxed mb-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \uc0\u24863 \u35613 \u24744 \u30340 \u22238 \u35206 \u33287 \u31069 \u31119 \u65292 \cf6 \strokec6 <\cf7 \strokec7 br\cf6 \strokec6 >\cf0 \strokec5 2027\uc0\u24180 02\u26376 08\u26085  \u26399 \u24453 \u33287 \u24744 \u30456 \u35211 \u65281 \cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "button"\cf0 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf8 \strokec8 "closeSuccessModal()"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full py-2.5 px-6 rounded-full bg-morandi-gold text-white text-sm font-medium tracking-widest hover:bg-morandi-goldDark transition-colors"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \uc0\u30906 \u35469 \cb1 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 // 1. \uc0\u20498 \u25976 \u35336 \u26178 \u22120 \u37007 \u36655  (\u30446 \u27161 \u26178 \u38291 \u65306 2027\u24180 02\u26376 08\u26085  09:30:00)\cf0 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 const\cf0 \strokec5  weddingDate = \cf8 \strokec8 new\cf0 \strokec5  \cf13 \strokec13 Date\cf0 \strokec5 (\cf10 \strokec10 '2027-02-08T09:30:00+08:00'\cf0 \strokec5 ).getTime();\cb1 \
+\
+\cb3         \cf8 \strokec8 function\cf0 \strokec5  updateCountdown() \{\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  now = \cf8 \strokec8 new\cf0 \strokec5  \cf13 \strokec13 Date\cf0 \strokec5 ().getTime();\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  distance = weddingDate - now;\cb1 \
+\
+\cb3             \cf8 \strokec8 if\cf0 \strokec5  (distance <= \cf12 \strokec12 0\cf0 \strokec5 ) \{\cb1 \
+\cb3                 document.getElementById(\cf10 \strokec10 'cd-days'\cf0 \strokec5 ).textContent = \cf10 \strokec10 '000'\cf0 \strokec5 ;\cb1 \
+\cb3                 document.getElementById(\cf10 \strokec10 'cd-hours'\cf0 \strokec5 ).textContent = \cf10 \strokec10 '00'\cf0 \strokec5 ;\cb1 \
+\cb3                 document.getElementById(\cf10 \strokec10 'cd-minutes'\cf0 \strokec5 ).textContent = \cf10 \strokec10 '00'\cf0 \strokec5 ;\cb1 \
+\cb3                 document.getElementById(\cf10 \strokec10 'cd-seconds'\cf0 \strokec5 ).textContent = \cf10 \strokec10 '00'\cf0 \strokec5 ;\cb1 \
+\cb3                 \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
+\cb3             \}\cb1 \
+\
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  days = \cf13 \strokec13 Math\cf0 \strokec5 .floor(distance / (\cf12 \strokec12 1000\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5  * \cf12 \strokec12 24\cf0 \strokec5 ));\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  hours = \cf13 \strokec13 Math\cf0 \strokec5 .floor((distance % (\cf12 \strokec12 1000\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5  * \cf12 \strokec12 24\cf0 \strokec5 )) / (\cf12 \strokec12 1000\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5 ));\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  minutes = \cf13 \strokec13 Math\cf0 \strokec5 .floor((distance % (\cf12 \strokec12 1000\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5 )) / (\cf12 \strokec12 1000\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5 ));\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  seconds = \cf13 \strokec13 Math\cf0 \strokec5 .floor((distance % (\cf12 \strokec12 1000\cf0 \strokec5  * \cf12 \strokec12 60\cf0 \strokec5 )) / \cf12 \strokec12 1000\cf0 \strokec5 );\cb1 \
+\
+\cb3             document.getElementById(\cf10 \strokec10 'cd-days'\cf0 \strokec5 ).textContent = \cf13 \strokec13 String\cf0 \strokec5 (days).padStart(\cf12 \strokec12 3\cf0 \strokec5 , \cf10 \strokec10 '0'\cf0 \strokec5 );\cb1 \
+\cb3             document.getElementById(\cf10 \strokec10 'cd-hours'\cf0 \strokec5 ).textContent = \cf13 \strokec13 String\cf0 \strokec5 (hours).padStart(\cf12 \strokec12 2\cf0 \strokec5 , \cf10 \strokec10 '0'\cf0 \strokec5 );\cb1 \
+\cb3             document.getElementById(\cf10 \strokec10 'cd-minutes'\cf0 \strokec5 ).textContent = \cf13 \strokec13 String\cf0 \strokec5 (minutes).padStart(\cf12 \strokec12 2\cf0 \strokec5 , \cf10 \strokec10 '0'\cf0 \strokec5 );\cb1 \
+\cb3             document.getElementById(\cf10 \strokec10 'cd-seconds'\cf0 \strokec5 ).textContent = \cf13 \strokec13 String\cf0 \strokec5 (seconds).padStart(\cf12 \strokec12 2\cf0 \strokec5 , \cf10 \strokec10 '0'\cf0 \strokec5 );\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         setInterval(updateCountdown, \cf12 \strokec12 1000\cf0 \strokec5 );\cb1 \
+\cb3         updateCountdown();\cb1 \
+\
+\cb3         \cf9 \strokec9 // 2. \uc0\u25722 \u30090 \u24335 \u38754 \u26495  (Accordion) \u20114 \u21205 \u37007 \u36655 \cf0 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 function\cf0 \strokec5  toggleAccordion(contentId, buttonEl) \{\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  content = document.getElementById(contentId);\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  icon = buttonEl.querySelector(\cf10 \strokec10 '.accordion-icon'\cf0 \strokec5 );\cb1 \
+\cb3             \cb1 \
+\cb3             content.classList.toggle(\cf10 \strokec10 'open'\cf0 \strokec5 );\cb1 \
+\cb3             \cf8 \strokec8 if\cf0 \strokec5  (content.classList.contains(\cf10 \strokec10 'open'\cf0 \strokec5 )) \{\cb1 \
+\cb3                 icon.style.transform = \cf10 \strokec10 'rotate(180deg)'\cf0 \strokec5 ;\cb1 \
+\cb3             \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
+\cb3                 icon.style.transform = \cf10 \strokec10 'rotate(0deg)'\cf0 \strokec5 ;\cb1 \
+\cb3             \}\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 // 3. \uc0\u26234 \u33021 \u34920 \u21934 \u37007 \u36655 \u65306 \u20677 \u22312 \u12300 \u21443 \u21152 \u21320 \u23476 \u20154 \u25976 \u12301 > 0 \u26178 \u39023 \u31034 \u21916 \u24086 \u23492 \u36865 \u26041 \u24335 \cf0 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 function\cf0 \strokec5  checkBanquetLogic() \{\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  banquetInput = document.getElementById(\cf10 \strokec10 'field-banquet-count'\cf0 \strokec5 );\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  invitationBox = document.getElementById(\cf10 \strokec10 'conditional-invitation-box'\cf0 \strokec5 );\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  invitationSelect = document.getElementById(\cf10 \strokec10 'field-invitation'\cf0 \strokec5 );\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  count = parseInt(banquetInput.value, \cf12 \strokec12 10\cf0 \strokec5 );\cb1 \
+\
+\cb3             \cf8 \strokec8 if\cf0 \strokec5  (!isNaN(count) && count > \cf12 \strokec12 0\cf0 \strokec5 ) \{\cb1 \
+\cb3                 invitationBox.classList.add(\cf10 \strokec10 'visible'\cf0 \strokec5 );\cb1 \
+\cb3                 invitationSelect.setAttribute(\cf10 \strokec10 'required'\cf0 \strokec5 , \cf10 \strokec10 'required'\cf0 \strokec5 );\cb1 \
+\cb3             \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
+\cb3                 invitationBox.classList.remove(\cf10 \strokec10 'visible'\cf0 \strokec5 );\cb1 \
+\cb3                 invitationSelect.removeAttribute(\cf10 \strokec10 'required'\cf0 \strokec5 );\cb1 \
+\cb3                 invitationSelect.value = \cf10 \strokec10 ''\cf0 \strokec5 ;\cb1 \
+\cb3             \}\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 // 4. \uc0\u38577 \u34255 \u24335  Iframe \u34920 \u21934 \u25552 \u20132 \u25511 \u21046 \cf0 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 let\cf0 \strokec5  formSubmitted = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\
+\cb3         \cf8 \strokec8 function\cf0 \strokec5  handleFormSubmit(event) \{\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  submitBtn = document.getElementById(\cf10 \strokec10 'submit-btn'\cf0 \strokec5 );\cb1 \
+\cb3             submitBtn.disabled = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3             submitBtn.textContent = \cf10 \strokec10 '\uc0\u20659 \u36865 \u20013 ...'\cf0 \strokec5 ;\cb1 \
+\cb3             formSubmitted = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf8 \strokec8 function\cf0 \strokec5  handleIframeLoad() \{\cb1 \
+\cb3             \cf8 \strokec8 if\cf0 \strokec5  (formSubmitted) \{\cb1 \
+\cb3                 formSubmitted = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3                 \cf8 \strokec8 const\cf0 \strokec5  submitBtn = document.getElementById(\cf10 \strokec10 'submit-btn'\cf0 \strokec5 );\cb1 \
+\cb3                 submitBtn.disabled = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
+\cb3                 submitBtn.textContent = \cf10 \strokec10 '\uc0\u36865 \u20986 \u20986 \u24109 \u22238 \u20989 '\cf0 \strokec5 ;\cb1 \
+\
+\cb3                 \cf9 \strokec9 // \uc0\u37325 \u32622 \u34920 \u21934 \u33287 \u38577 \u34255 \u26781 \u20214 \u27396 \u20301 \cf0 \cb1 \strokec5 \
+\cb3                 document.getElementById(\cf10 \strokec10 'rsvp-form'\cf0 \strokec5 ).reset();\cb1 \
+\cb3                 checkBanquetLogic();\cb1 \
+\
+\cb3                 \cf9 \strokec9 // \uc0\u39023 \u31034 \u32654 \u35264 \u30340 \u25104 \u21151 \u35338 \u24687 \u24392 \u31383 \cf0 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 const\cf0 \strokec5  modal = document.getElementById(\cf10 \strokec10 'success-modal'\cf0 \strokec5 );\cb1 \
+\cb3                 modal.classList.remove(\cf10 \strokec10 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3                 modal.classList.add(\cf10 \strokec10 'flex'\cf0 \strokec5 );\cb1 \
+\cb3             \}\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 // \uc0\u22312 \u33139 \u26412 \u23450 \u32681 \u23436 \u25104 \u24460 \u20877 \u21205 \u24907 \u32129 \u23450  iframe \u30340  load \u20107 \u20214 \u65292 \u36991 \u20813  HTML \u35299 \u26512 \u38918 \u24207 \u23566 \u33268 \u30340  ReferenceError\cf0 \cb1 \strokec5 \
+\cb3         document.getElementById(\cf10 \strokec10 'hidden_iframe'\cf0 \strokec5 ).addEventListener(\cf10 \strokec10 'load'\cf0 \strokec5 , handleIframeLoad);\cb1 \
+\
+\cb3         \cf8 \strokec8 function\cf0 \strokec5  closeSuccessModal() \{\cb1 \
+\cb3             \cf8 \strokec8 const\cf0 \strokec5  modal = document.getElementById(\cf10 \strokec10 'success-modal'\cf0 \strokec5 );\cb1 \
+\cb3             modal.classList.add(\cf10 \strokec10 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3             modal.classList.remove(\cf10 \strokec10 'flex'\cf0 \strokec5 );\cb1 \
+\cb3         \}\cb1 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 body\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 html\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+}
